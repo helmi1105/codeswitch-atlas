@@ -1,0 +1,386 @@
+{
+  "authors": [
+    [
+      "García, O",
+      19
+    ],
+    [
+      "Tai, KWH",
+      16
+    ],
+    [
+      "Tian, ZF",
+      16
+    ],
+    [
+      "Lin, AMY",
+      13
+    ],
+    [
+      "Wei, L",
+      12
+    ],
+    [
+      "Cenoz, J",
+      11
+    ],
+    [
+      "Dikilitas, K",
+      9
+    ],
+    [
+      "Galante, A",
+      9
+    ],
+    [
+      "Fang, F",
+      8
+    ],
+    [
+      "Gorter, D",
+      8
+    ]
+  ],
+  "institutions": [
+    [
+      "University of Hong Kong",
+      16
+    ],
+    [
+      "University of Witwatersrand",
+      15
+    ],
+    [
+      "City University of New York (CUNY) System",
+      13
+    ],
+    [
+      "University of South Africa",
+      10
+    ],
+    [
+      "University of Pennsylvania",
+      9
+    ],
+    [
+      "University of Johannesburg",
+      9
+    ],
+    [
+      "Stockholm University",
+      8
+    ],
+    [
+      "Monash University",
+      8
+    ],
+    [
+      "University System of Maryland; University of Maryland College Park",
+      8
+    ],
+    [
+      "University of Luxembourg",
+      8
+    ]
+  ],
+  "journals": [
+    [
+      "International Journal of Bilingual Education and Bilingualism",
+      162
+    ],
+    [
+      "Language and Education",
+      68
+    ],
+    [
+      "Journal of Language Identity and Education",
+      58
+    ],
+    [
+      "Linguistics and Education",
+      47
+    ],
+    [
+      "Journal of Multilingual and Multicultural Development",
+      46
+    ],
+    [
+      "International Journal of Multilingualism",
+      42
+    ],
+    [
+      "Applied Linguistics Review",
+      35
+    ],
+    [
+      "System",
+      32
+    ],
+    [
+      "International Multilingual Research Journal",
+      29
+    ],
+    [
+      "Translation and Translanguaging in Multilingual Contexts",
+      28
+    ]
+  ],
+  "papers": [
+    [
+      "Clarifying translanguaging and deconstructing named languages: A perspective from linguistics",
+      946,
+      2015,
+      "Otheguy, García & Reid"
+    ],
+    [
+      "Translanguaging: origins and development from school to street and beyond",
+      557,
+      2012,
+      "Lewis, Jones & Baker"
+    ],
+    [
+      "Translanguaging and transnational literacies in multilingual classrooms: a biliteracy lens",
+      361,
+      2012,
+      "Hornberger & Link"
+    ],
+    [
+      "Pedagogies and Practices in Multilingual Classrooms: Singularities in Pluralities",
+      332,
+      2011,
+      "García & Sylvan"
+    ],
+    [
+      "A Multilingual Perspective on Translanguaging",
+      317,
+      2017,
+      "MacSwan"
+    ],
+    [
+      "Reframing the Debate on Language Separation: Toward a Vision for Translanguaging Pedagogies in the Dual Language Classroom",
+      267,
+      2014,
+      "Palmer et al."
+    ],
+    [
+      "Minority languages and sustainable translanguaging: threat or opportunity?",
+      265,
+      2017,
+      "Cenoz & Gorter"
+    ],
+    [
+      "Plurilingualism and translanguaging: commonalities and divergences",
+      226,
+      2020,
+      "García & Otheguy"
+    ],
+    [
+      "Translanguaging, TexMex, and Bilingual Pedagogy: Emergent Bilinguals Learning Through the Vernacular",
+      199,
+      2013,
+      "Sayer"
+    ],
+    [
+      "Translanguaging Identities and Ideologies: Creating Transnational Space Through Flexible Multilingual Practices Amongst Chinese University Students in the UK",
+      192,
+      2013,
+      "Wei & Hua"
+    ]
+  ],
+  "conferences": [
+    [
+      "INTED (14th)",
+      3
+    ],
+    [
+      "ICL (24th) / IGIP (50th)",
+      2
+    ],
+    [
+      "CONAPLIN (9th)",
+      2
+    ],
+    [
+      "Interspeech",
+      2
+    ],
+    [
+      "EDULEARN (10th)",
+      2
+    ],
+    [
+      "EDULEARN (9th)",
+      2
+    ],
+    [
+      "Education and Migration—Languages Foregrounded",
+      2
+    ],
+    [
+      "ICERI (3rd)",
+      2
+    ],
+    [
+      "AICT (12th)",
+      2
+    ],
+    [
+      "INTCESS (6th)",
+      2
+    ]
+  ],
+  "topics": [
+    [
+      "−1 · Translanguaging and classroom dynamics",
+      [
+        4,
+        5,
+        3,
+        5,
+        7,
+        10,
+        10,
+        17,
+        27,
+        25,
+        30,
+        47,
+        47,
+        44,
+        62,
+        18
+      ]
+    ],
+    [
+      "0 · African multilingualism and educational policy",
+      [
+        0,
+        0,
+        2,
+        2,
+        3,
+        8,
+        6,
+        4,
+        6,
+        9,
+        10,
+        10,
+        20,
+        17,
+        26,
+        6
+      ]
+    ],
+    [
+      "1 · Code-switching mechanisms in instructional settings",
+      [
+        0,
+        0,
+        1,
+        1,
+        0,
+        1,
+        1,
+        2,
+        3,
+        6,
+        2,
+        4,
+        10,
+        6,
+        14,
+        3
+      ]
+    ],
+    [
+      "2 · Child bilingualism and family language practices",
+      [
+        0,
+        1,
+        2,
+        2,
+        2,
+        1,
+        3,
+        1,
+        6,
+        3,
+        7,
+        2,
+        10,
+        1,
+        5,
+        4
+      ]
+    ],
+    [
+      "3 · Translanguaging ideologies and social justice",
+      [
+        0,
+        0,
+        3,
+        0,
+        1,
+        6,
+        4,
+        4,
+        2,
+        1,
+        4,
+        2,
+        7,
+        4,
+        11,
+        1
+      ]
+    ],
+    [
+      "4 · STEM education and content-based multilingual instruction",
+      [
+        0,
+        1,
+        2,
+        0,
+        3,
+        3,
+        1,
+        1,
+        2,
+        6,
+        2,
+        0,
+        4,
+        6,
+        6,
+        3
+      ]
+    ]
+  ],
+  "clusters": [
+    [
+      "Bilingualism, code-switching, and social justice in education",
+      "bilingualism, biliteracy, code-switching, education, English language learners, equity, identity, literacy, pedagogy, science education, social justice, teacher education"
+    ],
+    [
+      "Multilingual education and translanguaging",
+      "CLIL, EMI, higher education, language education, language learning, multilingual education, multilingualism, pedagogical translanguaging, plurilingualism, translanguaging pedagogy, translation"
+    ],
+    [
+      "Classroom discourse and code-switching practices",
+      "bilingual education, classroom discourse, classroom interaction, code-switching, content and language integrated learning, conversation analysis, English-medium instruction, language policy"
+    ],
+    [
+      "Language ideology, assessment, and multimodal learning",
+      "assessment, English, English medium instruction, language choice, language ideology, multimodality, Spanish, translanguaging space"
+    ],
+    [
+      "Inclusion and early childhood multilingual education",
+      "bilingual, early childhood education, inclusion"
+    ],
+    [
+      "Emergent bilinguals and language ideologies",
+      "emergent bilinguals, language ideologies"
+    ]
+  ]
+}
